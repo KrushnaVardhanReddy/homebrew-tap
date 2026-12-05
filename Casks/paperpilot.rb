@@ -1,12 +1,12 @@
 cask "paperpilot" do
-  version "0.8.1"
+  version "0.9.0"
 
   if Hardware::CPU.arm?
     url "https://github.com/KrushnaVardhanReddy/PaperPilot/releases/download/v#{version}/PaperPilot_#{version}_aarch64.dmg"
-    sha256 "047c86e1e6db9faddc649047c12e6a8b39f6c2b64001e2abc028f3af8108714f"
+    sha256 "1322951529ccb82d126fa9b661208f2c4ca148d5f12daf30128f06584e8b61f9"
   else
     url "https://github.com/KrushnaVardhanReddy/PaperPilot/releases/download/v#{version}/PaperPilot_#{version}_aarch64.dmg"
-    sha256 "047c86e1e6db9faddc649047c12e6a8b39f6c2b64001e2abc028f3af8108714f"
+    sha256 "1322951529ccb82d126fa9b661208f2c4ca148d5f12daf30128f06584e8b61f9"
   end
 
   name "PaperPilot"
